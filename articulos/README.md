@@ -12,10 +12,3 @@ En esta carpeta se incorporarán los PDF de los tres artículos seleccionados, s
 
 3. **Farrelly y Baker (2023)** — *Generative Artificial Intelligence: Implications and Considerations for Higher Education Practice*.  
    DOI: https://doi.org/10.3390/educsci13111109
-
-## Reglas para incorporar los PDF
-
-- Descargar desde la página oficial del editor cuando exista opción de PDF y acceso abierto.
-- Respetar las licencias y condiciones de distribución.
-- Si no se puede redistribuir el archivo, no subirlo: conservar el DOI y el enlace oficial.
-- Nombrar los archivos de forma clara, por ejemplo: `Xia_et_al_2024.pdf`.
