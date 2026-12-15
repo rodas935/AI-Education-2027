@@ -29,11 +29,6 @@ La selección prioriza la pertinencia directa con IA generativa/ChatGPT y los re
 
 Los recuentos corresponden a la consulta indicada y no constituyen una clasificación de Scopus. La ficha de cada artículo debe revisarse antes de la entrega final.
 
-## Nota sobre los artículos
-Subir únicamente PDFs disponibles legalmente en acceso abierto o cuya distribución esté autorizada. Si no se puede compartir el PDF, incluir el DOI o el enlace oficial del editor.
-
-## Evento
-**AI EDUCATION 2027: El futuro del aprendizaje ya comenzó.**
 
 La actividad se presenta como una propuesta académica simulada para fines del trabajo de clase. Los investigadores mencionados no han confirmado su participación como ponentes.
 
