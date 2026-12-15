@@ -8,7 +8,7 @@ Se tomaron como referencia los perfiles de Google Scholar compartidos para el pr
 
 | Investigador | Índice h reportado | Perfil |
 |---|---:|---|
-| Thomas K. F. Chiu | 70 | https://scholar.google.com/citations?user=w axoip4AAAAJ |
+| Thomas K. F. Chiu | 70 | https://scholar.google.com/citations?user=waxoip4AAAAJ |
 | Fan Ouyang | 35 | https://scholar.google.com/citations?user=e-BjR6cAAAAJ |
 | Nick Baker | 30 | https://scholar.google.com/citations?user=iPUBT-IAAAAJ |
 
